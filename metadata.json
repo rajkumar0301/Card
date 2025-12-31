@@ -1,0 +1,7 @@
+{
+  "name": "Card Maker",
+  "description": "A professional-grade greeting card creator featuring photo editing, custom text, stickers, and AI-powered quote generation for the festive season.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
